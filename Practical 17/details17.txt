@@ -1,0 +1,13 @@
+PRACTICAL 17
+
+Title: Print Multiplication Table Pattern Using Nested For Loops
+
+Aim / Objective: Write a program to print a multiplication table pattern
+from 1 to 6 using nested for loops.
+
+Concept Used: Nested for loops, outer for loop, inner for loop,
+multiplication operator (*), increment operator (++), tab escape
+sequence ( and newline character ().
+
+Expected Output: 1 2 3 4 5 6 2 4 6 8 10 12 3 6 9 12 15 18 4 8 12 16 20
+24 5 10 15 20 25 30 6 12 18 24 30 36

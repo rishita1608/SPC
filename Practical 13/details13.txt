@@ -1,0 +1,12 @@
+PRACTICAL 13
+
+Title: Count Digits and Reverse a Number in C
+
+Aim / Objective: Create a program to count the digits in a given number
+and print its reverse.
+
+Concept Used: While loop, modulus operator, integer division,
+initialization, if statement, accumulator logic, assignment operators,
+scanf() and printf() functions.
+
+Expected Output: Input: 1234 Total digits: 4 Reverse of the number: 4321

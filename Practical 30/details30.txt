@@ -1,0 +1,16 @@
+PRACTICAL 30
+
+Title: Demonstrate Built-in String Handling Functions Using Menu-Driven
+Program
+
+Aim / Objective: Write a menu-driven C program to demonstrate built-in
+string functions such as strlen(), strcat(), strcpy(), strcmp() and
+strrev().
+
+Concept Used: Strings, character arrays, string.h header file, strlen()
+function, strcat() function, strcpy() function, strcmp() function,
+strrev() function, do-while loop, switch-case statement, break statement
+and default case.
+
+Expected Output: Display a menu containing different string operations
+and perform the selected operation based on the user’s choice.

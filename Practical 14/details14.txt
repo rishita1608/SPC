@@ -1,0 +1,11 @@
+PRACTICAL 14
+
+Title: Generate Fibonacci Series Using C
+
+Aim / Objective: Implement a C program to generate the Fibonacci series
+up to N terms.
+
+Concept Used: For loop, variable initialization, addition operator,
+variable updating, increment operator and sequential number generation.
+
+Expected Output: Input: 7 Fibonacci Series: 0 1 1 2 3 5 8

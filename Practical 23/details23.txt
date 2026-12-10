@@ -1,0 +1,15 @@
+PRACTICAL 23
+
+Title: Find Duplicate Elements in an Array
+
+Aim / Objective: Write a C program to find and display all duplicate
+elements present in an array of integers.
+
+Concept Used: One-dimensional arrays, array traversal, nested for loops,
+conditional statements, flag variable, comparison operator (==) and
+break statement.
+
+Expected Output: Input: Number of elements: 7 Array elements: 1 2 3 2 4
+5 3
+
+Duplicate elements are: 2 3

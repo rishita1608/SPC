@@ -1,0 +1,13 @@
+PRACTICAL 5
+
+Title: Demonstrate Variables, Constants and Scope in C
+
+Aim / Objective: Declare variables of different types such as int, float
+and char. Declare constants, assign values and display them. Experiment
+with naming conventions and variable scope.
+
+Concept Used: Variables, data types, constants, const keyword, global
+variables, local variables, naming conventions and printf() function.
+
+Expected Output: Integer value: 3 Float value: 92.50 Character value: A
+Constant value: 3.14 Global variable: 100

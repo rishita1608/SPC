@@ -1,0 +1,15 @@
+PRACTICAL 28
+
+Title: Add Two Complex Numbers Using Structures
+
+Aim / Objective: Create a C program to add two complex numbers using the
+concept of structures.
+
+Concept Used: Structure (struct), user-defined data type, structure
+members, structure variables, dot (.) operator, arithmetic operators and
+input/output functions.
+
+Expected Output: Input: First complex number: 3 + 4i Second complex
+number: 2 + 5i
+
+Sum = 5 + 9i

@@ -1,0 +1,11 @@
+PRACTICAL 1
+
+Title: Install C Compiler and Run the First Hello World Program
+
+Aim / Objective: Install a C compiler (GCC/Code::Blocks) and set up the
+IDE. Write, compile, and execute the first C program.
+
+Concept Used: Compiler installation, IDE setup, writing and executing a
+simple C program, compilation and program execution.
+
+Expected Output: Hello, World!

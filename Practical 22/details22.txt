@@ -1,0 +1,15 @@
+PRACTICAL 22
+
+Title: Perform Array Operations and Matrix Addition in C
+
+Aim / Objective: Write a program to store student marks in an array and
+calculate total, average, highest and lowest marks. Implement a
+two-dimensional array to perform matrix addition.
+
+Concept Used: One-dimensional arrays, two-dimensional arrays, array
+traversal, nested for loops, accumulator variable, conditional
+statements, type casting, array indexing and matrix addition.
+
+Expected Output: Display the total marks, average marks, highest marks
+and lowest marks of students. Display the resultant matrix after adding
+two matrices.

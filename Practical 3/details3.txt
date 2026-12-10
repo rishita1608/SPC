@@ -1,0 +1,13 @@
+PRACTICAL 3
+
+Title: Use Macros and Preprocessor Directives in C
+
+Aim / Objective: Write a program using macros and preprocessor
+directives. Use #define to create constants and include stdio.h.
+Demonstrate the effect of comments in the code.
+
+Concept Used: Preprocessor directives, header files, #define macro,
+symbolic constants, function-like macros, comments and printf()
+function.
+
+Expected Output: Radius: 5.00 Area of Circle: 78.5397

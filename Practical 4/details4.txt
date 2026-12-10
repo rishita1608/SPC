@@ -1,0 +1,14 @@
+PRACTICAL 4
+
+Title: Accept and Display Student Details Using C
+
+Aim / Objective: Write a C program to accept the user’s name, age and
+marks in three subjects. Display the entered details in a formatted
+manner.
+
+Concept Used: Variables, data types, character arrays, scanf() function,
+printf() function, format specifiers, arithmetic expressions and
+formatted output.
+
+Expected Output: Display the entered name, age and marks of three
+subjects in a formatted manner.

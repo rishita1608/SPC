@@ -1,0 +1,13 @@
+PRACTICAL 16
+
+Title: Print Different Star Patterns Using Nested Loops
+
+Aim / Objective: Write a program to print the following patterns: 1.
+Left-aligned star triangle. 2. Right-aligned star triangle.
+
+Concept Used: Nested for loops, outer loop, inner loop, increment
+operator, pattern logic, space printing and newline character ().
+
+Expected Output: Pattern (a):  *  * *  * * *  * * * * *
+
+Pattern (b):  *  * *  * * *  * * * * *

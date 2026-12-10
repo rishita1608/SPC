@@ -1,0 +1,14 @@
+PRACTICAL 19
+
+Title: Display Prime Numbers Between Intervals Using Functions
+
+Aim / Objective: Write a C program to display all prime numbers between
+two given intervals using a user-defined function.
+
+Concept Used: User-defined function, function calling, for loop, nested
+for loop, modulus operator, if-else statement, return statement and
+prime number checking logic.
+
+Expected Output: Input: Starting interval: 1 Ending interval: 20
+
+Prime numbers between 1 and 20 are: 2 3 5 7 11 13 17 19

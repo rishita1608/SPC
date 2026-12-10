@@ -1,0 +1,14 @@
+PRACTICAL 10
+
+Title: Calculate Student Grades Using Conditional Statements
+
+Aim / Objective: Create a program that calculates grades based on marks
+using if-else and else-if ladder. Implement switch-case to display
+corresponding grade remarks.
+
+Concept Used: if-else statement, else-if ladder, relational operators,
+logical AND operator, switch-case statement, break statement, char data
+type, scanf() and printf() functions.
+
+Expected Output: Display the student’s grade and corresponding remarks
+based on the marks entered.

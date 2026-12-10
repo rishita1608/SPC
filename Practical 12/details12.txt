@@ -1,0 +1,12 @@
+PRACTICAL 12
+
+Title: Check Armstrong Number Using For Loop
+
+Aim / Objective: Create a program to check whether a given number is an
+Armstrong number using a for loop.
+
+Concept Used: For loop, digit counting, modulus operator, integer
+division, pow() function, accumulator variable, if-else statement and
+math.h header file.
+
+Expected Output: Input: 153 153 is an Armstrong number.

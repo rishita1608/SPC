@@ -1,0 +1,13 @@
+PRACTICAL 8
+
+Title: Find Maximum of Three Numbers Using Ternary Operator
+
+Aim / Objective: Write a program using the ternary operator to find the
+maximum of three numbers. Perform type casting between int, float and
+char data types.
+
+Concept Used: Ternary operator, nested ternary operator, type casting,
+explicit type conversion, ASCII values, scanf() and printf() functions.
+
+Expected Output: Display the maximum of three entered numbers and the
+results of type casting.

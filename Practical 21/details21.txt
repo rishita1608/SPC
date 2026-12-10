@@ -1,0 +1,14 @@
+PRACTICAL 21
+
+Title: Demonstrate Storage Classes in C
+
+Aim / Objective: Write a C program to experiment with auto, static,
+register and extern storage classes. Observe the behavior and lifetime
+of variables.
+
+Concept Used: Storage classes, auto variable, static variable, register
+variable, extern variable, global variables, local variables and
+function calling.
+
+Expected Output: Demonstrate the values and behavior of variables
+declared using different storage classes.

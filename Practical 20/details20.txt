@@ -1,0 +1,18 @@
+PRACTICAL 20
+
+Title: Implement User-Defined Functions in C
+
+Aim / Objective: Write user-defined functions for: 1. Calculating
+factorial of a number. 2. Checking whether a number is prime. 3.
+Swapping two numbers.
+
+Concept Used: User-defined functions, function declaration, function
+definition, function calling, for loop, conditional statements, return
+statement, pointers, call by reference and temporary variable.
+
+Expected Output: Program (a): Input: 5 Factorial = 120
+
+Program (b): Input: 7 7 is a prime number.
+
+Program (c): Before swapping: num1 = 10, num2 = 20 After swapping: num1
+= 20, num2 = 10

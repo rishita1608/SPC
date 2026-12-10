@@ -1,0 +1,14 @@
+PRACTICAL 9
+
+Title: Evaluate Mathematical Equations Using C
+
+Aim / Objective: Write a program to evaluate the following equations: 1.
+V = u + at 2. S = ut + 1/2at^2 3. T = 2a + sqrt(b) + 9c 4. H =
+sqrt(b^2 + p^2)
+
+Concept Used: Header files (stdio.h and math.h), float data type,
+arithmetic operators, sqrt() function, pow() function, mathematical
+expressions, scanf() and printf() functions.
+
+Expected Output: Display the calculated values of V, S, T and H based on
+the user-entered inputs.

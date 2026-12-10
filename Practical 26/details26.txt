@@ -1,0 +1,14 @@
+PRACTICAL 26
+
+Title: Store and Display Student Details Using Array of Structures
+
+Aim / Objective: Implement a structure to store student details such as
+roll number, name and marks. Store multiple students in an array and
+display their information.
+
+Concept Used: Structure (struct), user-defined data type, structure
+members, array of structures, structure variables, dot (.) operator,
+array indexing and for loop.
+
+Expected Output: Display the roll number, name and marks of all students
+entered by the user.

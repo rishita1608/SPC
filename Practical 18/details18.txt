@@ -1,0 +1,20 @@
+PRACTICAL 18
+
+Title: Demonstrate Fibonacci Series, Sum of Even Numbers and Loop
+Control Statements
+
+Aim / Objective: Write programs to: 1. Print the first 10 Fibonacci
+numbers. 2. Calculate the sum of even numbers up to N. 3. Demonstrate
+the use of break, continue and goto statements in a loop.
+
+Concept Used: For loop, variable initialization, Fibonacci sequence,
+arithmetic operators, modulus operator, if statement, accumulator
+variable, break statement, continue statement and goto statement.
+
+Expected Output: Program (a): First 10 Fibonacci numbers: 0 1 1 2 3 5 8
+13 21 34
+
+Program (b), for input 10: Sum of even numbers from 1 to 10 = 30
+
+Program (c): Display the loop behavior using break, continue and goto
+statements.

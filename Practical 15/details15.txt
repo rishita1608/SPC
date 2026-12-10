@@ -1,0 +1,16 @@
+PRACTICAL 15
+
+Title: Demonstrate Switch-Case Statement in C
+
+Aim / Objective: Write the following programs using switch-case
+statement: 1. Check whether an input alphabet is a vowel or consonant.
+2. Check whether a number is positive, negative or zero.
+
+Concept Used: Switch-case statement, character data type, multiple case
+labels, default case, if-else statement, relational operators, logical
+AND/OR operators, nested switch, Boolean expressions, break statement
+and input/output functions.
+
+Expected Output: Program (i): Enter an alphabet: A A is a vowel.
+
+Program (ii): Enter a number: -5 -5 is negative.

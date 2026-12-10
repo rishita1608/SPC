@@ -1,0 +1,11 @@
+PRACTICAL 11
+
+Title: Calculate the Sum of First N Natural Numbers Using While Loop
+
+Aim / Objective: Create a C program using a while loop to calculate the
+sum of the first N natural numbers.
+
+Concept Used: While loop, initialization, conditional expression,
+addition operator, increment operator and accumulator variable.
+
+Expected Output: Input: 5 Sum of first 5 natural numbers = 15

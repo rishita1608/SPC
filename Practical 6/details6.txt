@@ -1,0 +1,13 @@
+PRACTICAL 6
+
+Title: Demonstrate Data Types and Type Modifiers in C
+
+Aim / Objective: Write a program to demonstrate different data types and
+type modifiers. Display their memory sizes using sizeof() and perform
+arithmetic operations.
+
+Concept Used: Data types, type modifiers, sizeof() operator, variable
+initialization, arithmetic operators and printf() function.
+
+Expected Output: Display the values, memory sizes of different data
+types and results of addition, subtraction, multiplication and division.

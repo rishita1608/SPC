@@ -1,0 +1,11 @@
+PRACTICAL 2
+
+Title: Print “Hello, C!” Using a Simple C Program
+
+Aim / Objective: Write a simple C program to print “Hello, C!” on the
+screen. Demonstrate comments, main() function, and basic C syntax.
+
+Concept Used: Basic C syntax, comments, main() function, printf()
+function, return statement and program execution.
+
+Expected Output: Hello, C!

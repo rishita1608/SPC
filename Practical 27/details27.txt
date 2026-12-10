@@ -1,0 +1,15 @@
+PRACTICAL 27
+
+Title: Add Two Distances Using Structures in C
+
+Aim / Objective: Create a C program to add two distances given in feet
+and inches using the concept of structures.
+
+Concept Used: Structure (struct), structure variables, structure
+members, dot (.) operator, arithmetic operators, conditional statements,
+integer division and modulus operator.
+
+Expected Output: Input: First distance: 5 feet 8 inches Second distance:
+3 feet 7 inches
+
+Total Distance = 9 feet 3 inches

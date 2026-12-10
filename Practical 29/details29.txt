@@ -1,0 +1,14 @@
+PRACTICAL 29
+
+Title: Store Employee Information Using Array of Structures and Array
+Within Structure
+
+Aim / Objective: Write a C program to store information of five
+employees using: 1. Array of structures. 2. Array within a structure.
+
+Concept Used: Structure (struct), array of structures, array within
+structure, structure members, nested for loops, array indexing, dot (.)
+operator and input/output functions.
+
+Expected Output: Display the ID, name and salary values of all five
+employees.
